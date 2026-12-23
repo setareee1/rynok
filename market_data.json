@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1797985064473,
+  "last_updated": 1797985163098,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
@@ -918,13 +918,13 @@
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1797985064473,
-        "price": 4.2326,
-        "drift": -0.0257,
-        "volatility": 0.022,
-        "decay": 0.9,
-        "event_id": "evt_1797985064473_82y2k",
-        "event_title": "Смена власти в Аустре",
+        "timestamp": 1797985163098,
+        "price": 3.9904,
+        "drift": -0.05,
+        "volatility": 0.025,
+        "decay": 0.88,
+        "event_id": "evt_1797985163098_oi3ov",
+        "event_title": "Родственный путч в Аустре",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1745,6 +1745,18 @@
           "decay": 0.9,
           "event_id": "evt_1797984967308_kyija",
           "event_title": "Аустра признает поражение",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1797985064473,
+          "price": 4.2326,
+          "drift": -0.0257,
+          "volatility": 0.022,
+          "decay": 0.9,
+          "event_id": "evt_1797985064473_82y2k",
+          "event_title": "Смена власти в Аустре",
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -11824,6 +11836,22 @@
   },
   "events": [
     {
+      "id": "evt_1797985163098_oi3ov",
+      "timestamp": 1797985163098,
+      "title": "Родственный путч в Аустре",
+      "raw_text": "В Аустре начался «рождественский путч»",
+      "impacts": [
+        {
+          "ticker": "VYN",
+          "drift": -0.05,
+          "volatility": 0.025,
+          "decay": 0.88,
+          "reason": "Внутренний политический кризис и угроза стабильности режима"
+        }
+      ],
+      "source": "groq"
+    },
+    {
       "id": "evt_1797985064473_82y2k",
       "timestamp": 1797985064473,
       "title": "Смена власти в Аустре",
@@ -14822,22 +14850,6 @@
       "impacts": [
         {
           "ticker": "URE",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        }
-      ],
-      "source": "regex"
-    },
-    {
-      "id": "evt_1795960318230_34dta",
-      "timestamp": 1795960318230,
-      "title": "ПМ-Гросса и его делагаты желают посетить и выст...",
-      "raw_text": "ПМ-Гросса и его делагаты желают посетить и выступить в проционском парламенте",
-      "impacts": [
-        {
-          "ticker": "OIL",
           "drift": 0.0005,
           "volatility": 0.005,
           "decay": 0.9,
