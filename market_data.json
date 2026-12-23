@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798053450295,
+  "last_updated": 1798053529251,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 252.8945,
-        "drift": 0.0046,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 253.1389,
+        "drift": -0.0046,
+        "volatility": 0.005,
+        "decay": 0.94,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1792910658385,
-          "price": 265.6168,
-          "drift": 0.0062,
-          "volatility": 0.008,
-          "decay": 0.9,
-          "event_id": "evt_1792910658385_52hm1",
-          "event_title": "Прокон: безвиз с 12 странами"
-        },
         {
           "timestamp": 1792913359265,
           "price": 271.6231,
@@ -913,18 +904,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 252.8945,
+          "drift": 0.0046,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 1.965,
-        "drift": 0.0043,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1...",
+        "timestamp": 1798053529251,
+        "price": 2.0186,
+        "drift": -0.0129,
+        "volatility": 0.01,
+        "decay": 0.89,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1856,29 +1856,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 1.965,
+          "drift": 0.0043,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1...",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 179.5581,
-        "drift": 0.0043,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 181.8891,
+        "drift": 0.0114,
+        "volatility": 0.006,
+        "decay": 0.94,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1794270679398,
-          "price": 180.3537,
-          "drift": 0.0071,
-          "volatility": 0.008,
-          "decay": 0.9,
-          "event_id": "evt_1794270679398_52vlt",
-          "event_title": "Военная реформа в Негеции"
-        },
         {
           "timestamp": 1794270692107,
           "price": 181.3769,
@@ -2769,29 +2772,29 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 179.5581,
+          "drift": 0.0043,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 93.1123,
-        "drift": 0.0035,
+        "timestamp": 1798053529251,
+        "price": 93.5805,
+        "drift": -0.0047,
         "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "decay": 0.92,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1792690488662,
-          "price": 55.4937,
-          "drift": 0.0118,
-          "volatility": 0.005,
-          "decay": 0.93,
-          "event_id": "evt_1792690488662_uja7x",
-          "event_title": "Призыв Гросса к миру Негеции и Вергилии"
-        },
         {
           "timestamp": 1792692756010,
           "price": 63.2804,
@@ -3682,18 +3685,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 93.1123,
+          "drift": 0.0035,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 72.872,
-        "drift": 0.0033,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 74.2769,
+        "drift": -0.0089,
+        "volatility": 0.009,
+        "decay": 0.9,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -4361,6 +4373,15 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 72.872,
+          "drift": 0.0033,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
@@ -4838,24 +4859,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 60.7447,
-        "drift": 0.0032,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 60.9597,
+        "drift": -0.0063,
+        "volatility": 0.008,
+        "decay": 0.91,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1794318677670,
-          "price": 55.0745,
-          "drift": 0.0032,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1794318677670_u5wga",
-          "event_title": "Хоккейный матч: Гросс vs Просперия"
-        },
         {
           "timestamp": 1794501426548,
           "price": 54.4514,
@@ -5746,18 +5758,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 60.7447,
+          "drift": 0.0032,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 41.953,
-        "drift": 0.003,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 42.4591,
+        "drift": -0.005,
+        "volatility": 0.008,
+        "decay": 0.91,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -6173,18 +6194,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 41.953,
+          "drift": 0.003,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 36.9038,
-        "drift": 0.0029,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 37.5749,
+        "drift": -0.0057,
+        "volatility": 0.008,
+        "decay": 0.91,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -6492,18 +6522,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 36.9038,
+          "drift": 0.0029,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 27.9927,
-        "drift": 0.0027,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 28.2908,
+        "drift": -0.0109,
+        "volatility": 0.013,
+        "decay": 0.86,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -6829,18 +6868,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 27.9927,
+          "drift": 0.0027,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 20.8648,
-        "drift": 0.0026,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 20.7268,
+        "drift": -0.0017,
+        "volatility": 0.006,
+        "decay": 0.93,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -7094,18 +7142,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 20.8648,
+          "drift": 0.0026,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 17.3532,
-        "drift": 0.0025,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 17.2531,
+        "drift": -0.0075,
+        "volatility": 0.01,
+        "decay": 0.89,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -7485,18 +7542,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 17.3532,
+          "drift": 0.0025,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 15.3377,
-        "drift": 0.0025,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 15.3396,
+        "drift": -0.0092,
+        "volatility": 0.012,
+        "decay": 0.87,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -8236,18 +8302,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 15.3377,
+          "drift": 0.0025,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 31.3368,
+        "timestamp": 1798053529251,
+        "price": 31.1672,
         "drift": 0.0026,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "volatility": 0.005,
+        "decay": 0.94,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -8528,18 +8603,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 31.3368,
+          "drift": 0.0026,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 38.8627,
-        "drift": 0.0027,
-        "volatility": 0.007,
+        "timestamp": 1798053529251,
+        "price": 38.3333,
+        "drift": -0.0091,
+        "volatility": 0.011,
         "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -8820,18 +8904,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 38.8627,
+          "drift": 0.0027,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 13.5777,
-        "drift": 0.0024,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 13.771,
+        "drift": -0.0016,
+        "volatility": 0.006,
+        "decay": 0.93,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -9355,18 +9448,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 13.5777,
+          "drift": 0.0024,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 9.8602,
-        "drift": 0.0023,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 10.0017,
+        "drift": 0.0031,
+        "volatility": 0.005,
+        "decay": 0.94,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -9971,18 +10073,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 9.8602,
+          "drift": 0.0023,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 24.8587,
-        "drift": 0.0026,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 24.7201,
+        "drift": -0.007,
+        "volatility": 0.009,
+        "decay": 0.9,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -10623,18 +10734,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 24.8587,
+          "drift": 0.0026,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 4.6469,
-        "drift": 0.0021,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 4.6207,
+        "drift": -0.0048,
+        "volatility": 0.009,
+        "decay": 0.9,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -11023,6 +11143,15 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 4.6469,
+          "drift": 0.0021,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
@@ -11941,13 +12070,13 @@
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 5.7344,
-        "drift": 0.0022,
+        "timestamp": 1798053529251,
+        "price": 5.7798,
+        "drift": -0.0022,
         "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "decay": 0.92,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -12084,18 +12213,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 5.7344,
+          "drift": 0.0022,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 5.116,
-        "drift": 0.0022,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 5.047,
+        "drift": 0.0007,
+        "volatility": 0.006,
+        "decay": 0.93,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -12268,18 +12406,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 5.116,
+          "drift": 0.0022,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 7.8543,
-        "drift": 0.0024,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
+        "timestamp": 1798053529251,
+        "price": 7.8379,
+        "drift": -0.0016,
+        "volatility": 0.006,
+        "decay": 0.93,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы"
       },
       "history_anchors": [
         {
@@ -12524,18 +12671,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции"
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 7.8543,
+          "drift": 0.0024,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1..."
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 47.0805,
-        "drift": 0.003,
-        "volatility": 0.007,
-        "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1...",
+        "timestamp": 1798053529251,
+        "price": 46.9719,
+        "drift": 0.002,
+        "volatility": 0.005,
+        "decay": 0.94,
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы",
         "base_price": 50
       },
       "history_anchors": [
@@ -12636,18 +12792,28 @@
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 47.0805,
+          "drift": 0.003,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1...",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798053450295,
-        "price": 17.6692,
-        "drift": 0.0025,
-        "volatility": 0.007,
+        "timestamp": 1798053529251,
+        "price": 17.6336,
+        "drift": -0.0083,
+        "volatility": 0.011,
         "decay": 0.88,
-        "event_id": "evt_1798053450295_nwki2",
-        "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1...",
+        "event_id": "evt_1798053529251_wp7he",
+        "event_title": "Итоги сезона: лидерство Негеции и провалы",
         "base_price": 18
       },
       "history_anchors": [
@@ -12868,6 +13034,16 @@
           "event_id": "evt_1798053419592_gcn3z",
           "event_title": "Итоги спортивного сезона: лидерство Негеции",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798053450295,
+          "price": 17.6692,
+          "drift": 0.0025,
+          "volatility": 0.007,
+          "decay": 0.88,
+          "event_id": "evt_1798053450295_nwki2",
+          "event_title": "3. ПРОЦЕНТ ПОБЕД (по убыванию)\n\n1.🥇Негеция — 1...",
+          "base_price": 18
         }
       ]
     },
@@ -12965,6 +13141,176 @@
     }
   },
   "events": [
+    {
+      "id": "evt_1798053529251_wp7he",
+      "timestamp": 1798053529251,
+      "title": "Итоги сезона: лидерство Негеции и провалы",
+      "raw_text": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время — по возрастанию, чем меньше, тем лучше)\n\n1.🥇Негеция — 0 (0 / 0)\n2.🥈Хисолия — 3 (1 / 2)\n3.🥉Мантия — 4 (3 / 1)\n4. Аурумберг — 4 (3 / 1)\n5. Южный Сапах — 4 (2 / 2)\n6. Асмаин — 5 (1 / 4)\n7. Новая Кайландия — 5 (1 / 4)\n8. Ферондия — 5 (1 / 4)\n9. Северный Сапах — 5 (0 / 5)\n10. Вергилия — 6 (5 / 1)\n11. Люменария — 6 (5 / 1)\n12. Критания — 7 (0 / 7)\n13. Гросс — 8 (6 / 2)\n14. Роха — 8 (4 / 4)\n15. Гайяна — 8 (2 / 6)\n16. Ярландия — 9 (6 / 3)\n17. Урия — 9 (6 / 3)\n18. Аустра — 9 (3 / 6)\n19. Расшатай — 9 (2 / 7)\n20. Процион (Просперия) — 11 (3 / 8)\n21. Этрория — 11 (1 / 10)\n22. Фертенберг (Энландия / Фертилиум) — 12 (2 / 10)\n23. 👎🏻 Эшкирия — 13 (2 / 11)\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "NEL",
+          "drift": 0.0114,
+          "volatility": 0.006,
+          "decay": 0.94,
+          "reason": "Абсолютное лидерство (0 поражений) укрепляет доверие к экономике"
+        },
+        {
+          "ticker": "HRN",
+          "drift": 0.0031,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "reason": "Второе место в таблице, умеренный позитивный сигнал"
+        },
+        {
+          "ticker": "VLT",
+          "drift": 0.0026,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "reason": "Третье место, стабильный результат"
+        },
+        {
+          "ticker": "ADM",
+          "drift": 0.002,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "reason": "Умеренный результат (4 поражения), нейтрально-позитивный фон"
+        },
+        {
+          "ticker": "SVR",
+          "drift": 0.0007,
+          "volatility": 0.006,
+          "decay": 0.93,
+          "reason": "Средний результат (4 поражения), слабое влияние"
+        },
+        {
+          "ticker": "AZM",
+          "drift": -0.0016,
+          "volatility": 0.006,
+          "decay": 0.93,
+          "reason": "Пять поражений, легкий негативный импульс"
+        },
+        {
+          "ticker": "KRN",
+          "drift": -0.0017,
+          "volatility": 0.006,
+          "decay": 0.93,
+          "reason": "Пять поражений, легкий негативный импульс"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": -0.0016,
+          "volatility": 0.006,
+          "decay": 0.93,
+          "reason": "Пять поражений, легкий негативный импульс"
+        },
+        {
+          "ticker": "NVR",
+          "drift": -0.0022,
+          "volatility": 0.007,
+          "decay": 0.92,
+          "reason": "Пять поражений, умеренный негатив"
+        },
+        {
+          "ticker": "VNG",
+          "drift": -0.0047,
+          "volatility": 0.007,
+          "decay": 0.92,
+          "reason": "Шесть поражений, заметный негативный сигнал"
+        },
+        {
+          "ticker": "ETH",
+          "drift": -0.0046,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "reason": "Шесть поражений, но статус сверхдержавы смягчает удар"
+        },
+        {
+          "ticker": "VTN",
+          "drift": -0.005,
+          "volatility": 0.008,
+          "decay": 0.91,
+          "reason": "Семь поражений, негативное влияние на военный профиль"
+        },
+        {
+          "ticker": "OIL",
+          "drift": -0.0063,
+          "volatility": 0.008,
+          "decay": 0.91,
+          "reason": "Восемь поражений, умеренный негатив"
+        },
+        {
+          "ticker": "RVN",
+          "drift": -0.0057,
+          "volatility": 0.008,
+          "decay": 0.91,
+          "reason": "Восемь поражений, умеренный негатив"
+        },
+        {
+          "ticker": "OMY",
+          "drift": -0.0048,
+          "volatility": 0.009,
+          "decay": 0.9,
+          "reason": "Восемь поражений, негативный импульс"
+        },
+        {
+          "ticker": "YRL",
+          "drift": -0.0089,
+          "volatility": 0.009,
+          "decay": 0.9,
+          "reason": "Девять поражений, сильный негатив для tech-профиля"
+        },
+        {
+          "ticker": "URE",
+          "drift": -0.007,
+          "volatility": 0.009,
+          "decay": 0.9,
+          "reason": "Девять поражений, сильный негатив"
+        },
+        {
+          "ticker": "VYN",
+          "drift": -0.0129,
+          "volatility": 0.01,
+          "decay": 0.89,
+          "reason": "Девять поражений, негатив для военной державы"
+        },
+        {
+          "ticker": "RSH",
+          "drift": -0.0075,
+          "volatility": 0.01,
+          "decay": 0.89,
+          "reason": "Девять поражений, негатив для аутаркической модели"
+        },
+        {
+          "ticker": "PRN",
+          "drift": -0.0083,
+          "volatility": 0.011,
+          "decay": 0.88,
+          "reason": "Одиннадцать поражений, выраженный негатив"
+        },
+        {
+          "ticker": "ETW",
+          "drift": -0.0091,
+          "volatility": 0.011,
+          "decay": 0.88,
+          "reason": "Одиннадцать поражений, выраженный негатив"
+        },
+        {
+          "ticker": "FRT",
+          "drift": -0.0092,
+          "volatility": 0.012,
+          "decay": 0.87,
+          "reason": "Двенадцать поражений, сильный негатив"
+        },
+        {
+          "ticker": "SHK",
+          "drift": -0.0109,
+          "volatility": 0.013,
+          "decay": 0.86,
+          "reason": "Тринадцатое место, худший результат среди активных, сильный негатив"
+        }
+      ],
+      "source": "groq"
+    },
     {
       "id": "evt_1798053450295_nwki2",
       "timestamp": 1798053450295,
@@ -16920,29 +17266,6 @@
       "timestamp": 1795960348160,
       "title": "Люменария еще еще еще раз сбрасывает левиафан н...",
       "raw_text": "Люменария еще еще еще раз сбрасывает левиафан на негецию",
-      "impacts": [
-        {
-          "ticker": "ETH",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        },
-        {
-          "ticker": "NEL",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        }
-      ],
-      "source": "regex"
-    },
-    {
-      "id": "evt_1795960345552_ta1c0",
-      "timestamp": 1795960345552,
-      "title": "Люменария еще еще раз сбрасывает левиафан на не...",
-      "raw_text": "Люменария еще еще раз сбрасывает левиафан на негецию",
       "impacts": [
         {
           "ticker": "ETH",
