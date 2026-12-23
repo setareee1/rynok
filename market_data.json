@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798052846613,
+  "last_updated": 1798053131500,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 255.4508,
-        "drift": -0.0062,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 246.0327,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1792850376047,
-          "price": 269.653,
-          "drift": 0.0046,
-          "volatility": 0.005,
-          "decay": 0.88,
-          "event_id": "evt_1792850376047_kse8d",
-          "event_title": "Переговоры Гросса и Вергилии в Люменарии"
-        },
         {
           "timestamp": 1792859881483,
           "price": 274.3637,
@@ -913,18 +904,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 255.4508,
+          "drift": -0.0062,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 2.0263,
-        "drift": -0.0057,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 1.9985,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1808,29 +1808,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 2.0263,
+          "drift": -0.0057,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 183.0872,
-        "drift": -0.0057,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 180.0001,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1794269941141,
-          "price": 190.1197,
-          "drift": -0.0071,
-          "volatility": 0.008,
-          "decay": 0.9,
-          "event_id": "evt_1794269941141_n8tmc",
-          "event_title": "Национализация водных территорий Негецией"
-        },
         {
           "timestamp": 1794270327337,
           "price": 182.0501,
@@ -2721,29 +2724,29 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 183.0872,
+          "drift": -0.0057,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 97.0283,
-        "drift": -0.0047,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 93.027,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1792566745000,
-          "price": 51.0941,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1792566745000_message2834",
-          "event_title": "ВСН продолжают активное наступление вглубь остр..."
-        },
         {
           "timestamp": 1792567058000,
           "price": 51.0181,
@@ -3634,18 +3637,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 97.0283,
+          "drift": -0.0047,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 74.5437,
-        "drift": -0.0044,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 72.0297,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -4277,6 +4289,15 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 74.5437,
+          "drift": -0.0044,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
@@ -4754,24 +4775,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 57.5704,
-        "drift": -0.0042,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 58.3359,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1794221880305,
-          "price": 57.6961,
-          "drift": 0.0053,
-          "volatility": 0.008,
-          "decay": 0.9,
-          "event_id": "evt_1794221880305_65fi7",
-          "event_title": "Пивной экспансионизм Проциона"
-        },
         {
           "timestamp": 1794226717384,
           "price": 60.1484,
@@ -5662,18 +5674,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 57.5704,
+          "drift": -0.0042,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 42.4954,
-        "drift": -0.004,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 42.1463,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -6053,18 +6074,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 42.4954,
+          "drift": -0.004,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 35.9472,
-        "drift": -0.0038,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 35.9168,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -6336,18 +6366,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 35.9472,
+          "drift": -0.0038,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 28.5686,
-        "drift": -0.0036,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 28.4687,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -6637,18 +6676,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 28.5686,
+          "drift": -0.0036,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 21.7007,
-        "drift": -0.0035,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 20.4705,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -6866,18 +6914,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 21.7007,
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 17.8951,
-        "drift": -0.0033,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 17.3476,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -7221,18 +7278,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 17.8951,
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 15.7615,
-        "drift": -0.0033,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 15.5807,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -7936,18 +8002,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 15.7615,
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 31.389,
-        "drift": -0.0035,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 31.5042,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -8192,18 +8267,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 31.389,
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 39.6691,
-        "drift": -0.0036,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 39.9939,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -8448,18 +8532,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 39.6691,
+          "drift": -0.0036,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 12.8735,
-        "drift": -0.0032,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 13.3899,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -8947,18 +9040,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 12.8735,
+          "drift": -0.0032,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 9.6206,
-        "drift": -0.0031,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 9.6481,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -9527,18 +9629,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 9.6206,
+          "drift": -0.0031,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 25.2948,
-        "drift": -0.0035,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 24.9441,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -10143,18 +10254,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 25.2948,
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 4.504,
-        "drift": -0.0028,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 4.493,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -10507,29 +10627,29 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 4.504,
+          "drift": -0.0028,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "TGR": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 2.7968,
-        "drift": -0.0027,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 2.664,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1792507324000,
-          "price": 3.8061,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1792507324000_message2730",
-          "event_title": "Гросс кинул запрос на то чтобы его делегация пе..."
-        },
         {
           "timestamp": 1792507655000,
           "price": 3.7935,
@@ -11420,18 +11540,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 2.7968,
+          "drift": -0.0027,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 5.5518,
-        "drift": -0.003,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 5.5457,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -11532,18 +11661,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 5.5518,
+          "drift": -0.003,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 5.2709,
-        "drift": -0.003,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 5.124,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -11680,18 +11818,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 5.2709,
+          "drift": -0.003,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 7.72,
-        "drift": -0.0032,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 7.7432,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
       },
       "history_anchors": [
         {
@@ -11900,18 +12047,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС..."
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 7.72,
+          "drift": -0.0032,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 49.4019,
-        "drift": -0.004,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 47.8736,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
         "base_price": 50
       },
       "history_anchors": [
@@ -11972,18 +12128,28 @@
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС...",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 49.4019,
+          "drift": -0.004,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 16.9354,
-        "drift": -0.0033,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 17.0727,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
         "base_price": 18
       },
       "history_anchors": [
@@ -12164,18 +12330,28 @@
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС...",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 16.9354,
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+          "base_price": 18
         }
       ]
     },
     "TSH": {
       "current_anchor": {
-        "timestamp": 1798052846613,
-        "price": 9.6274,
-        "drift": -0.0031,
-        "volatility": 0.012,
+        "timestamp": 1798053131500,
+        "price": 9.9437,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798052846613_lstty",
-        "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+        "event_id": "evt_1798053131500_tsf6v",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
         "base_price": 10
       },
       "history_anchors": [
@@ -12226,11 +12402,205 @@
           "event_id": "evt_1798052842318_i4vj3",
           "event_title": "СТАТИСТИКА ИИХО НА 31 ДЕКАБРЯ 2026:\n\n1. КОЛИЧЕС...",
           "base_price": 10
+        },
+        {
+          "timestamp": 1798052846613,
+          "price": 9.6274,
+          "drift": -0.0031,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798052846613_lstty",
+          "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
+          "base_price": 10
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "evt_1798053131500_tsf6v",
+      "timestamp": 1798053131500,
+      "title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+      "raw_text": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n🥇1. Процион (Просперия) — 23\n🥈2. Фертенберг (Энландия / Фертилиум) — 22\n🥉3. Негеция — 20\n4. Вергилия — 20\n5. Люменария — 18\n6. Гросс — 17\n7. Урия — 17\n8. Асмаин — 16\n9. Ярландия — 16\n10. Хисолия — 15\n11. Роха — 15\n12. Аустра — 15\n13. Расшатай — 15\n14. Эшкирия — 15\n15. Критания — 14\n16. Этрория — 14\n17. Мантия — 8\n18. Южный Сапах — 8\n19. Новая Кайландия — 8\n20. Северный Сапах — 8\n21. Гайяна — 8\n22. Ферондия — 7\n👎🏻 23. Аурумберг — 6\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "ETH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "NEL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VYN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VNG",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "YRL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "OIL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "ADM",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VTN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "RVN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "SHK",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "KRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "RSH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "PRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "FRT",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VLT",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "ETW",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "AZM",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "HRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "URE",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "OMY",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "TSH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "NVR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "TGR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "SVR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        }
+      ],
+      "source": "regex"
+    },
     {
       "id": "evt_1798052846613_lstty",
       "timestamp": 1798052846613,
@@ -15563,29 +15933,6 @@
           "volatility": 0.012,
           "decay": 0.9,
           "reason": "Военные удары, разрушения, протесты или конфликтный фон"
-        }
-      ],
-      "source": "regex"
-    },
-    {
-      "id": "evt_1795960335241_dysgp",
-      "timestamp": 1795960335241,
-      "title": "2059 год: | 🤩 | Гросс хозяин ЧМ по хоккею, бер...",
-      "raw_text": "2059 год: | 🤩 | Гросс хозяин ЧМ по хоккею, берет 3 место, а | 🤩 | Просперия (Процион) не выходит в плей-офф\n\n2060 год: | 🤩 | Процион хозяин ЧМ по хоккею, берет 3 место, а | 🤩 | Гросс не выходит в плей-офф",
-      "impacts": [
-        {
-          "ticker": "TVR",
-          "drift": 0.0032,
-          "volatility": 0.005,
-          "decay": 0.85,
-          "reason": "Позитивные геополитические или экономические факторы"
-        },
-        {
-          "ticker": "OIL",
-          "drift": 0.0032,
-          "volatility": 0.005,
-          "decay": 0.85,
-          "reason": "Позитивные геополитические или экономические факторы"
         }
       ],
       "source": "regex"
