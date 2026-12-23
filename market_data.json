@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798053948684,
+  "last_updated": 1798053977095,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 244.5639,
-        "drift": 0.0031,
+        "timestamp": 1798053977095,
+        "price": 245.9378,
+        "drift": 0.0015,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1793284425859,
-          "price": 247.1938,
-          "drift": 0.0031,
-          "volatility": 0.005,
-          "decay": 0.92,
-          "event_id": "evt_1793284425859_pak2z",
-          "event_title": "Парламентские выборы в Гроссе"
-        },
         {
           "timestamp": 1793284496012,
           "price": 247.1179,
@@ -913,18 +904,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 244.5639,
+          "drift": 0.0031,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 1.9644,
-        "drift": 0,
+        "timestamp": 1798053977095,
+        "price": 1.9458,
+        "drift": 0.0014,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб",
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1928,29 +1928,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 1.9644,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 181.3947,
-        "drift": 0.0057,
-        "volatility": 0.007,
+        "timestamp": 1798053977095,
+        "price": 182.43,
+        "drift": 0.0043,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1794272033276,
-          "price": 195.4149,
-          "drift": 0.0071,
-          "volatility": 0.012,
-          "decay": 0.9,
-          "event_id": "evt_1794272033276_4zg3i",
-          "event_title": "Негеция угрожает блокадой Критании"
-        },
         {
           "timestamp": 1794272275922,
           "price": 203.9563,
@@ -2841,29 +2844,29 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 181.3947,
+          "drift": 0.0057,
+          "volatility": 0.007,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 91.15,
-        "drift": 0.0059,
-        "volatility": 0.008,
+        "timestamp": 1798053977095,
+        "price": 91.3414,
+        "drift": 0.0024,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1792709668985,
-          "price": 47.1041,
-          "drift": -0.0529,
-          "volatility": 0.018,
-          "decay": 0.92,
-          "event_id": "evt_1792709668985_0x7hy",
-          "event_title": "Экстремальные морозы в Вергилии"
-        },
         {
           "timestamp": 1792743467402,
           "price": 24.2926,
@@ -3754,18 +3757,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 91.15,
+          "drift": 0.0059,
+          "volatility": 0.008,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 68.7552,
+        "timestamp": 1798053977095,
+        "price": 68.7346,
         "drift": 0.0011,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -4487,6 +4499,15 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 68.7552,
+          "drift": 0.0011,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
@@ -4964,24 +4985,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 60.6303,
-        "drift": 0.0021,
+        "timestamp": 1798053977095,
+        "price": 60.898,
+        "drift": 0.0042,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
-        {
-          "timestamp": 1794740418284,
-          "price": 47.8427,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1794740418284_36rj5",
-          "event_title": "15 ноября — 2-й тур | Группа А:\n1. Негеция — Эт..."
-        },
         {
           "timestamp": 1794832796183,
           "price": 51.3319,
@@ -5872,18 +5884,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 60.6303,
+          "drift": 0.0021,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 42.5035,
-        "drift": -0.003,
-        "volatility": 0.006,
+        "timestamp": 1798053977095,
+        "price": 42.1307,
+        "drift": 0.002,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -6353,18 +6374,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 42.5035,
+          "drift": -0.003,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 36.493,
-        "drift": -0.001,
+        "timestamp": 1798053977095,
+        "price": 35.9054,
+        "drift": 0.001,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -6726,18 +6756,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 36.493,
+          "drift": -0.001,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 27.8067,
-        "drift": -0.0073,
-        "volatility": 0.011,
+        "timestamp": 1798053977095,
+        "price": 27.4284,
+        "drift": 0.0009,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -7117,18 +7156,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 27.8067,
+          "drift": -0.0073,
+          "volatility": 0.011,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 20.6945,
-        "drift": -0.0017,
+        "timestamp": 1798053977095,
+        "price": 20.6051,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -7436,18 +7484,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 20.6945,
+          "drift": -0.0017,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 17.2147,
-        "drift": -0.0033,
-        "volatility": 0.007,
+        "timestamp": 1798053977095,
+        "price": 17.1925,
+        "drift": 0.0008,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -7881,18 +7938,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 17.2147,
+          "drift": -0.0033,
+          "volatility": 0.007,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 14.5418,
-        "drift": -0.0017,
+        "timestamp": 1798053977095,
+        "price": 14.3213,
+        "drift": 0.0025,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -8686,18 +8752,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 14.5418,
+          "drift": -0.0017,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 31.4464,
-        "drift": 0.0017,
+        "timestamp": 1798053977095,
+        "price": 31.5582,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -9032,18 +9107,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 31.4464,
+          "drift": 0.0017,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 35.5869,
-        "drift": -0.0064,
-        "volatility": 0.01,
+        "timestamp": 1798053977095,
+        "price": 34.814,
+        "drift": 0.0009,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -9378,18 +9462,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 35.5869,
+          "drift": -0.0064,
+          "volatility": 0.01,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 13.7304,
-        "drift": 0.0024,
-        "volatility": 0.006,
+        "timestamp": 1798053977095,
+        "price": 13.7656,
+        "drift": 0.0008,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -9967,18 +10060,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 13.7304,
+          "drift": 0.0024,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 10.4491,
-        "drift": 0.0008,
+        "timestamp": 1798053977095,
+        "price": 10.5172,
+        "drift": 0.0015,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -10637,18 +10739,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 10.4491,
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 24.4347,
-        "drift": 0,
+        "timestamp": 1798053977095,
+        "price": 24.6439,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -11343,18 +11454,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 24.4347,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 4.5263,
-        "drift": -0.0041,
-        "volatility": 0.009,
+        "timestamp": 1798053977095,
+        "price": 4.452,
+        "drift": -0.0007,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -11797,6 +11917,15 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 4.5263,
+          "drift": -0.0041,
+          "volatility": 0.009,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
@@ -12715,13 +12844,13 @@
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 5.8134,
-        "drift": -0.003,
-        "volatility": 0.007,
+        "timestamp": 1798053977095,
+        "price": 5.7975,
+        "drift": 0.0007,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -12912,18 +13041,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 5.8134,
+          "drift": -0.003,
+          "volatility": 0.007,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 4.9918,
-        "drift": 0,
+        "timestamp": 1798053977095,
+        "price": 4.9717,
+        "drift": 0.0007,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -13150,18 +13288,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 4.9918,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 7.5971,
-        "drift": -0.004,
-        "volatility": 0.008,
+        "timestamp": 1798053977095,
+        "price": 7.5562,
+        "drift": 0.0008,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб"
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы"
       },
       "history_anchors": [
         {
@@ -13460,18 +13607,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн..."
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 7.5971,
+          "drift": -0.004,
+          "volatility": 0.008,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб"
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 45.8994,
+        "timestamp": 1798053977095,
+        "price": 45.8191,
         "drift": 0,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб",
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы",
         "base_price": 50
       },
       "history_anchors": [
@@ -13632,18 +13788,28 @@
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн...",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 45.8994,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798053948684,
-        "price": 17.079,
-        "drift": -0.0042,
-        "volatility": 0.008,
+        "timestamp": 1798053977095,
+        "price": 17.2203,
+        "drift": 0.0008,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053948684_lity7",
-        "event_title": "Итоги хоккейного турнира: разница шайб",
+        "event_id": "evt_1798053977095_a0h9f",
+        "event_title": "Итоги футбольного турнира: сухие победы",
         "base_price": 18
       },
       "history_anchors": [
@@ -13924,6 +14090,16 @@
           "event_id": "evt_1798053907823_2aynx",
           "event_title": "8. НАДЁЖНОСТЬ ОБОРОНЫ (пропущенных шайб в средн...",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798053948684,
+          "price": 17.079,
+          "drift": -0.0042,
+          "volatility": 0.008,
+          "decay": 0.9,
+          "event_id": "evt_1798053948684_lity7",
+          "event_title": "Итоги хоккейного турнира: разница шайб",
+          "base_price": 18
         }
       ]
     },
@@ -14061,6 +14237,176 @@
     }
   },
   "events": [
+    {
+      "id": "evt_1798053977095_a0h9f",
+      "timestamp": 1798053977095,
+      "title": "Итоги футбольного турнира: сухие победы",
+      "raw_text": "10. МАТЧИ «НА НОЛЬ» (сухие победы — по убыванию)\n\n1.🥇Гросс — 6\n2.🥈Негеция — 5\n3.🥉Фертенберг (Энландия / Фертилиум) — 4\n4. Вергилия — 3\n5. Хисолия — 3\n6. Критания — 3\n7. Люменария — 2\n8. Процион (Просперия) — 2\n9. Асмаин — 2\n10. Роха — 2\n11. Аустра — 2\n12. Расшатай — 2\n13. Мантия — 2\n14. Северный Сапах — 2\n15. Урия — 1\n16. Ярландия — 1\n17. Южный Сапах — 1\n18. Этрория — 1\n19. Новая Кайландия — 1\n20. Ферондия — 1\n21. Эшкирия — 1\n22. Аурумберг — 0\n23. 👎🏻 Гайяна — 0\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "OIL",
+          "drift": 0.0042,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Победа в спортивном турнире (6 сухих побед), позитивный имиджевый эффект"
+        },
+        {
+          "ticker": "NEL",
+          "drift": 0.0043,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Второе место в турнире (5 сухих побед), умеренный позитив"
+        },
+        {
+          "ticker": "FRT",
+          "drift": 0.0025,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Третье место в турнире (4 сухие победы), умеренный позитив"
+        },
+        {
+          "ticker": "VNG",
+          "drift": 0.0024,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (3 сухие победы), минимальный позитив"
+        },
+        {
+          "ticker": "HRN",
+          "drift": 0.0015,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (3 сухие победы), минимальный позитив"
+        },
+        {
+          "ticker": "VTN",
+          "drift": 0.002,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (3 сухие победы), минимальный позитив"
+        },
+        {
+          "ticker": "ETH",
+          "drift": 0.0015,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "PRN",
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "AZM",
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "RVN",
+          "drift": 0.001,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "VYN",
+          "drift": 0.0014,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "RSH",
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "VLT",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "NVR",
+          "drift": 0.0007,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (2 сухие победы), незначительный позитив"
+        },
+        {
+          "ticker": "URE",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "YRL",
+          "drift": 0.0011,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "SVR",
+          "drift": 0.0007,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "ETW",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "KRN",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "SHK",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (1 сухая победа), незначительный позитив"
+        },
+        {
+          "ticker": "ADM",
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Участие в турнире (0 сухих побед), нейтральный эффект"
+        },
+        {
+          "ticker": "OMY",
+          "drift": -0.0007,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Последнее место в турнире (0 сухих побед), минимальный негатив"
+        }
+      ],
+      "source": "groq"
+    },
     {
       "id": "evt_1798053948684_lity7",
       "timestamp": 1798053948684,
@@ -18978,22 +19324,6 @@
         }
       ],
       "source": "groq"
-    },
-    {
-      "id": "evt_1796059895635_28kap",
-      "timestamp": 1796059895635,
-      "title": "Нападающий негециец падает при силовом приёме н...",
-      "raw_text": "Нападающий негециец падает при силовом приёме на борту, требуется медпомощь, происходит замена\n\nМатч продолжается",
-      "impacts": [
-        {
-          "ticker": "NEL",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        }
-      ],
-      "source": "regex"
     }
   ]
 }
