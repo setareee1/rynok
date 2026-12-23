@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798053131500,
+  "last_updated": 1798053296793,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 246.0327,
+        "timestamp": 1798053296793,
+        "price": 249.5221,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1792859881483,
-          "price": 274.3637,
-          "drift": 0.0046,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1792859881483_nstnc",
-          "event_title": "Люменария признала Процион"
-        },
         {
           "timestamp": 1792859886173,
           "price": 274.4514,
@@ -913,18 +904,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 246.0327,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 1.9985,
+        "timestamp": 1798053296793,
+        "price": 1.9871,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1820,29 +1820,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 1.9985,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 180.0001,
+        "timestamp": 1798053296793,
+        "price": 179.1007,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1794270327337,
-          "price": 182.0501,
-          "drift": 0.0057,
-          "volatility": 0.006,
-          "decay": 0.9,
-          "event_id": "evt_1794270327337_rfxfd",
-          "event_title": "Переговоры Негеции и Аурумберга"
-        },
         {
           "timestamp": 1794270335508,
           "price": 181.3023,
@@ -2733,29 +2736,29 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 180.0001,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 93.027,
+        "timestamp": 1798053296793,
+        "price": 93.3259,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1792567058000,
-          "price": 51.0181,
-          "drift": -0.0082,
-          "volatility": 0.015,
-          "decay": 0.91,
-          "event_id": "evt_1792567058000_message2840",
-          "event_title": "Следствием быстрого продвижения негецких войск ..."
-        },
         {
           "timestamp": 1792572550000,
           "price": 47.1106,
@@ -3646,18 +3649,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 93.027,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 72.0297,
+        "timestamp": 1798053296793,
+        "price": 72.7861,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -4298,6 +4310,15 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 72.0297,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
@@ -4775,24 +4796,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 58.3359,
+        "timestamp": 1798053296793,
+        "price": 59.3714,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1794226717384,
-          "price": 60.1484,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1794226717384_8i17x",
-          "event_title": "Пивные компании Проциона желают открыть пивные ..."
-        },
         {
           "timestamp": 1794300922419,
           "price": 55.013,
@@ -5683,18 +5695,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 58.3359,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 42.1463,
+        "timestamp": 1798053296793,
+        "price": 42.303,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -6083,18 +6104,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 42.1463,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 35.9168,
+        "timestamp": 1798053296793,
+        "price": 36.5159,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -6375,18 +6405,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 35.9168,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 28.4687,
+        "timestamp": 1798053296793,
+        "price": 28.2053,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -6685,18 +6724,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 28.4687,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 20.4705,
+        "timestamp": 1798053296793,
+        "price": 20.5267,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -6923,18 +6971,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 20.4705,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 17.3476,
+        "timestamp": 1798053296793,
+        "price": 17.3362,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -7287,18 +7344,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 17.3476,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 15.5807,
+        "timestamp": 1798053296793,
+        "price": 15.4741,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -8011,18 +8077,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 15.5807,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 31.5042,
+        "timestamp": 1798053296793,
+        "price": 30.8523,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -8276,18 +8351,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 31.5042,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 39.9939,
+        "timestamp": 1798053296793,
+        "price": 39.4117,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -8541,18 +8625,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 39.9939,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 13.3899,
+        "timestamp": 1798053296793,
+        "price": 13.3933,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -9049,18 +9142,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 13.3899,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 9.6481,
+        "timestamp": 1798053296793,
+        "price": 9.7368,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -9638,18 +9740,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 9.6481,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 24.9441,
+        "timestamp": 1798053296793,
+        "price": 25.0903,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -10263,18 +10374,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 24.9441,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 4.493,
+        "timestamp": 1798053296793,
+        "price": 4.5507,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -10636,29 +10756,29 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 4.493,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "TGR": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 2.664,
+        "timestamp": 1798053296793,
+        "price": 2.7059,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1792507655000,
-          "price": 3.7935,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1792507655000_message2731",
-          "event_title": "Пагристан принимает запрос\n\nПагристан принимает..."
-        },
         {
           "timestamp": 1792535876000,
           "price": 3.5404,
@@ -11549,18 +11669,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 2.664,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 5.5457,
+        "timestamp": 1798053296793,
+        "price": 5.6079,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -11670,18 +11799,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 5.5457,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 5.124,
+        "timestamp": 1798053296793,
+        "price": 5.1289,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -11827,18 +11965,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 5.124,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 7.7432,
+        "timestamp": 1798053296793,
+        "price": 7.7582,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
       },
       "history_anchors": [
         {
@@ -12056,18 +12203,27 @@
           "decay": 0.9,
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах..."
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 7.7432,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 47.8736,
+        "timestamp": 1798053296793,
+        "price": 47.3702,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
         "base_price": 50
       },
       "history_anchors": [
@@ -12138,18 +12294,28 @@
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 47.8736,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 17.0727,
+        "timestamp": 1798053296793,
+        "price": 17.3672,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
         "base_price": 18
       },
       "history_anchors": [
@@ -12340,18 +12506,28 @@
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 17.0727,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+          "base_price": 18
         }
       ]
     },
     "TSH": {
       "current_anchor": {
-        "timestamp": 1798053131500,
-        "price": 9.9437,
+        "timestamp": 1798053296793,
+        "price": 9.7943,
         "drift": 0.0005,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053131500_tsf6v",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+        "event_id": "evt_1798053296793_i25tc",
+        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
         "base_price": 10
       },
       "history_anchors": [
@@ -12412,11 +12588,205 @@
           "event_id": "evt_1798052846613_lstty",
           "event_title": "14. Критания — 3\n15. Аустра — 3\n16. Южный Сапах...",
           "base_price": 10
+        },
+        {
+          "timestamp": 1798053131500,
+          "price": 9.9437,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053131500_tsf6v",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
+          "base_price": 10
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "evt_1798053296793_i25tc",
+      "timestamp": 1798053296793,
+      "title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+      "raw_text": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1.🥇Процион (Просперия) — 23\n2.🥈Фертенберг (Энландия / Фертилиум) — 22\n3.🥉Негеция — 20\n4. Вергилия — 20\n5. Люменария — 18\n6. Гросс — 17\n7. Урия — 17\n8. Асмаин — 16\n9. Ярландия — 16\n10. Хисолия — 15\n11. Роха — 15\n12. Аустра — 15\n13. Расшатай — 15\n14. Эшкирия — 15\n15. Критания — 14\n16. Этрория — 14\n17. Мантия — 8\n18. Южный Сапах — 8\n19. Новая Кайландия — 8\n20. Северный Сапах — 8\n21. Гайяна — 8\n22. Ферондия — 7\n23. 👎🏻 Аурумберг — 6\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "ETH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "NEL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VYN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VNG",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "YRL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "OIL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "ADM",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VTN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "RVN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "SHK",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "KRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "RSH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "PRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "FRT",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VLT",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "ETW",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "AZM",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "HRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "URE",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "OMY",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "TSH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "NVR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "TGR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "SVR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        }
+      ],
+      "source": "regex"
+    },
     {
       "id": "evt_1798053131500_tsf6v",
       "timestamp": 1798053131500,
@@ -15917,22 +16287,6 @@
           "volatility": 0.005,
           "decay": 0.9,
           "reason": "Позитивные геополитические или экономические факторы"
-        }
-      ],
-      "source": "regex"
-    },
-    {
-      "id": "evt_1795960337456_qjjks",
-      "timestamp": 1795960337456,
-      "title": "Негеция просит повременить с атаками, а лучше в...",
-      "raw_text": "Негеция просит повременить с атаками, а лучше в целом отказаться  от них из-за проведения ИИХО на территориях Проциона",
-      "impacts": [
-        {
-          "ticker": "NEL",
-          "drift": -0.0057,
-          "volatility": 0.012,
-          "decay": 0.9,
-          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
         }
       ],
       "source": "regex"
