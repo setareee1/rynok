@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1797984967308,
+  "last_updated": 1797985064473,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
@@ -918,13 +918,13 @@
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1797984967308,
-        "price": 4.4377,
-        "drift": -0.0643,
-        "volatility": 0.025,
+        "timestamp": 1797985064473,
+        "price": 4.2326,
+        "drift": -0.0257,
+        "volatility": 0.022,
         "decay": 0.9,
-        "event_id": "evt_1797984967308_kyija",
-        "event_title": "Аустра признает поражение",
+        "event_id": "evt_1797985064473_82y2k",
+        "event_title": "Смена власти в Аустре",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1733,6 +1733,18 @@
           "decay": 0.9,
           "event_id": "evt_1797984802533_1gd52",
           "event_title": "Медиа-контроль в Аустре",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1797984967308,
+          "price": 4.4377,
+          "drift": -0.0643,
+          "volatility": 0.025,
+          "decay": 0.9,
+          "event_id": "evt_1797984967308_kyija",
+          "event_title": "Аустра признает поражение",
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -11812,6 +11824,22 @@
   },
   "events": [
     {
+      "id": "evt_1797985064473_82y2k",
+      "timestamp": 1797985064473,
+      "title": "Смена власти в Аустре",
+      "raw_text": "Яркое знамя поднялась над зданием парламента Аустры.",
+      "impacts": [
+        {
+          "ticker": "VYN",
+          "drift": -0.0257,
+          "volatility": 0.022,
+          "decay": 0.9,
+          "reason": "Смена политического режима (поднятие знамени над парламентом) создает неопределенность и риск для инвесторов"
+        }
+      ],
+      "source": "groq"
+    },
+    {
       "id": "evt_1797984967308_kyija",
       "timestamp": 1797984967308,
       "title": "Аустра признает поражение",
@@ -14810,22 +14838,6 @@
       "impacts": [
         {
           "ticker": "OIL",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        }
-      ],
-      "source": "regex"
-    },
-    {
-      "id": "evt_1795960315510_8fqri",
-      "timestamp": 1795960315510,
-      "title": "После матча с Костей Урией правительство Процио...",
-      "raw_text": "После матча с Костей Урией правительство Проциона проведёт собрание",
-      "impacts": [
-        {
-          "ticker": "URE",
           "drift": 0.0005,
           "volatility": 0.005,
           "decay": 0.9,
