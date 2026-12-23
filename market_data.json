@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798053296793,
+  "last_updated": 1798053419592,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 249.5221,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 252.2795,
+        "drift": 0.0046,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
-        {
-          "timestamp": 1792859886173,
-          "price": 274.4514,
-          "drift": 0.0062,
-          "volatility": 0.005,
-          "decay": 0.92,
-          "event_id": "evt_1792859886173_2vneb",
-          "event_title": "Люменария признала Процион"
-        },
         {
           "timestamp": 1792866123576,
           "price": 280.8992,
@@ -913,18 +904,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 249.5221,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 1.9871,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 1.969,
+        "drift": 0.0014,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
@@ -1832,29 +1832,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 1.9871,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 179.1007,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 178.5112,
+        "drift": 0.0071,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
-        {
-          "timestamp": 1794270335508,
-          "price": 181.3023,
-          "drift": 0.0057,
-          "volatility": 0.006,
-          "decay": 0.9,
-          "event_id": "evt_1794270335508_u5jyb",
-          "event_title": "Переговоры Негеции и Аурумберга"
-        },
         {
           "timestamp": 1794270597022,
           "price": 185.6211,
@@ -2745,29 +2748,29 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 179.1007,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 93.3259,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 93.1191,
+        "drift": 0.0047,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
-        {
-          "timestamp": 1792572550000,
-          "price": 47.1106,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1792572550000_message2879",
-          "event_title": "В связи с неожиданным для ВСН мощным отпором ар..."
-        },
         {
           "timestamp": 1792678416235,
           "price": 46.0194,
@@ -3658,18 +3661,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 93.3259,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 72.7861,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 72.642,
+        "drift": 0.0022,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -4319,6 +4331,15 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 72.7861,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
@@ -4796,24 +4817,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 59.3714,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 59.991,
+        "drift": 0.0021,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
-        {
-          "timestamp": 1794300922419,
-          "price": 55.013,
-          "drift": 0.0011,
-          "volatility": 0.005,
-          "decay": 0.95,
-          "event_id": "evt_1794300922419_km2nq",
-          "event_title": "Перенос матча в Гроссе из-за ГХЛ"
-        },
         {
           "timestamp": 1794318672263,
           "price": 55.0688,
@@ -5704,18 +5716,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 59.3714,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 42.303,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 42.0269,
+        "drift": 0.002,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -6113,18 +6134,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 42.303,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 36.5159,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 36.4079,
+        "drift": 0.0019,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -6414,18 +6444,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 36.5159,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 28.2053,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 28.1204,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -6733,18 +6772,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 28.2053,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 20.5267,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 20.6965,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -6980,18 +7028,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 20.5267,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 17.3362,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 17.4106,
+        "drift": 0.0008,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -7353,18 +7410,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 17.3362,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 15.4741,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 15.408,
+        "drift": 0.0017,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -8086,18 +8152,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 15.4741,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 30.8523,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 31.2846,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -8360,18 +8435,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 30.8523,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 39.4117,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 39.045,
+        "drift": 0.0009,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -8634,18 +8718,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 39.4117,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 13.3933,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 13.4841,
+        "drift": 0.0024,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -9151,18 +9244,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 13.3933,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 9.7368,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 9.8091,
+        "drift": 0.0023,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -9749,18 +9851,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 9.7368,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 25.0903,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 24.9755,
+        "drift": 0.0017,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -10383,18 +10494,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 25.0903,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 4.5507,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 4.6004,
+        "drift": -0.0014,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -10765,6 +10885,15 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 4.5507,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
@@ -11683,13 +11812,13 @@
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 5.6079,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 5.6741,
+        "drift": 0.0007,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -11808,18 +11937,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 5.6079,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 5.1289,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 5.1454,
+        "drift": 0.0007,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -11974,18 +12112,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 5.1289,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 7.7582,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 7.7893,
+        "drift": 0.0008,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции"
       },
       "history_anchors": [
         {
@@ -12212,18 +12359,27 @@
           "decay": 0.9,
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e..."
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 7.7582,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 47.3702,
-        "drift": 0.0005,
+        "timestamp": 1798053419592,
+        "price": 47.2287,
+        "drift": 0.001,
         "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции",
         "base_price": 50
       },
       "history_anchors": [
@@ -12304,18 +12460,28 @@
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 47.3702,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798053296793,
-        "price": 17.3672,
-        "drift": 0.0005,
-        "volatility": 0.005,
+        "timestamp": 1798053419592,
+        "price": 17.5291,
+        "drift": 0.0025,
+        "volatility": 0.006,
         "decay": 0.9,
-        "event_id": "evt_1798053296793_i25tc",
-        "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+        "event_id": "evt_1798053419592_gcn3z",
+        "event_title": "Итоги спортивного сезона: лидерство Негеции",
         "base_price": 18
       },
       "history_anchors": [
@@ -12516,6 +12682,16 @@
           "event_id": "evt_1798053131500_tsf6v",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n\ud83e...",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798053296793,
+          "price": 17.3672,
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "event_id": "evt_1798053296793_i25tc",
+          "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
+          "base_price": 18
         }
       ]
     },
@@ -12603,6 +12779,176 @@
     }
   },
   "events": [
+    {
+      "id": "evt_1798053419592_gcn3z",
+      "timestamp": 1798053419592,
+      "title": "Итоги спортивного сезона: лидерство Негеции",
+      "raw_text": "2. ПОБЕДЫ (всего / в осн. время / в ОТ и Б — по убыванию)\n\n1.🥇Негеция — 20 (15 / 5)\n2.🥈Вергилия — 14 (11 / 3)\n3.🥉Люменария — 12 (6 / 6)\n4. Хисолия — 12 (5 / 7)\n5. Процион (Просперия) — 12 (5 / 7)\n6. Асмаин — 11 (7 / 4)\n7. Фертенберг (Энландия / Фертилиум) — 10 (7 / 3)\n8. Гросс — 9 (7 / 2)\n9. Урия — 8 (3 / 5)\n10. Ярландия — 7 (5 / 2)\n11. Роха — 7 (4 / 3)\n12. Критания — 7 (3 / 4)\n13. Аустра — 6 (6 / 0)\n14. Расшатай — 6 (3 / 3)\n15. Мантия — 4 (4 / 0)\n16. Южный Сапах — 4 (2 / 2)\n17. Новая Кайландия — 3 (2 / 1)\n18. Северный Сапах — 3 (2 / 1)\n19. Этрория — 3 (1 / 2)\n20. Аурумберг — 2 (2 / 0)\n21. Ферондия — 2 (2 / 0)\n22. Эшкирия — 2 (2 / 0)\n23. 👎🏻 Гайяна — 0 (0 / 0)\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "NEL",
+          "drift": 0.0071,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "Победа в спортивном сезоне, рост национального патриотизма"
+        },
+        {
+          "ticker": "VNG",
+          "drift": 0.0047,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "Второе место в спортивном сезоне, позитивный имидж"
+        },
+        {
+          "ticker": "ETH",
+          "drift": 0.0046,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Третье место, умеренный позитивный эффект"
+        },
+        {
+          "ticker": "HRN",
+          "drift": 0.0023,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "4-е место, небольшой позитивный импульс"
+        },
+        {
+          "ticker": "PRN",
+          "drift": 0.0025,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "4-е место, небольшой позитивный импульс"
+        },
+        {
+          "ticker": "AZM",
+          "drift": 0.0024,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "6-е место, умеренный позитив"
+        },
+        {
+          "ticker": "FRT",
+          "drift": 0.0017,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "7-е место, минимальный позитив"
+        },
+        {
+          "ticker": "OIL",
+          "drift": 0.0021,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "8-е место, минимальный позитив"
+        },
+        {
+          "ticker": "URE",
+          "drift": 0.0017,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "9-е место, минимальный позитив"
+        },
+        {
+          "ticker": "YRL",
+          "drift": 0.0022,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "10-е место, минимальный позитив"
+        },
+        {
+          "ticker": "RVN",
+          "drift": 0.0019,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "11-е место, минимальный позитив"
+        },
+        {
+          "ticker": "VTN",
+          "drift": 0.002,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "12-е место, минимальный позитив"
+        },
+        {
+          "ticker": "VYN",
+          "drift": 0.0014,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "13-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "RSH",
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "14-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "VLT",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "15-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "SVR",
+          "drift": 0.0007,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "16-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "KRN",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "17-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "NVR",
+          "drift": 0.0007,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "18-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "ETW",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "19-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "ADM",
+          "drift": 0.001,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "20-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "21-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "SHK",
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "22-е место, нейтрально-позитивный эффект"
+        },
+        {
+          "ticker": "OMY",
+          "drift": -0.0014,
+          "volatility": 0.006,
+          "decay": 0.9,
+          "reason": "Последнее место (0 побед), негативный имиджевый эффект"
+        }
+      ],
+      "source": "groq"
+    },
     {
       "id": "evt_1798053296793_i25tc",
       "timestamp": 1798053296793,
@@ -16250,29 +16596,6 @@
       "timestamp": 1795960343166,
       "title": "Люменария еще раз сбрасывает левиафан на негецию",
       "raw_text": "Люменария еще раз сбрасывает левиафан на негецию",
-      "impacts": [
-        {
-          "ticker": "ETH",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        },
-        {
-          "ticker": "NEL",
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "reason": "Позитивные геополитические или экономические факторы"
-        }
-      ],
-      "source": "regex"
-    },
-    {
-      "id": "evt_1795960340353_h03g6",
-      "timestamp": 1795960340353,
-      "title": "Люменария сбрасывает левиафан на негецию",
-      "raw_text": "Люменария сбрасывает левиафан на негецию",
       "impacts": [
         {
           "ticker": "ETH",
