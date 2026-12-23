@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798058637731,
+  "last_updated": 1798058653519,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 248.9232,
-        "drift": 0.0031,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 250.1358,
+        "drift": -0.0062,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1793457423755,
-          "price": 185.6355,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1793457423755_r2om6",
-          "event_title": "Габриэль Зигенштейн публично поблагодарил премь..."
-        },
         {
           "timestamp": 1793459617983,
           "price": 189.2764,
@@ -913,32 +904,32 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 248.9232,
+          "drift": 0.0031,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 1.9198,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений",
+        "timestamp": 1798058653519,
+        "price": 1.9287,
+        "drift": -0.0057,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз...",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
       },
       "history_anchors": [
-        {
-          "timestamp": 1790342213000,
-          "price": 141.8981,
-          "drift": -0.0057,
-          "volatility": 0.006,
-          "decay": 0.85,
-          "event_id": "evt_1790342213000_message1091",
-          "event_title": "Люменарийский Инквизиториат заявил, что сын Фел..."
-        },
         {
           "timestamp": 1790342343000,
           "price": 137.9802,
@@ -2048,29 +2039,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 1.9198,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 217.6958,
-        "drift": 0.0043,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 216.4082,
+        "drift": -0.0057,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1795166871728,
-          "price": 182.9806,
-          "drift": 0.0043,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1795166871728_q87ad",
-          "event_title": "Международный конкурс алкоголя в Проционе"
-        },
         {
           "timestamp": 1795166897104,
           "price": 182.2104,
@@ -2961,29 +2955,29 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 217.6958,
+          "drift": 0.0043,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 116.5237,
-        "drift": 0.0035,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 117.2434,
+        "drift": -0.0047,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1793178416077,
-          "price": 88.9306,
-          "drift": -0.0047,
-          "volatility": 0.009,
-          "decay": 0.9,
-          "event_id": "evt_1793178416077_2wmlg",
-          "event_title": "Последний призыв к переговорам: Негеция и Вергилия"
-        },
         {
           "timestamp": 1793178885758,
           "price": 87.9866,
@@ -3874,29 +3868,29 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 116.5237,
+          "drift": 0.0035,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 69.3612,
-        "drift": 0.0011,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 68.9003,
+        "drift": -0.0044,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1790267976000,
-          "price": 75,
-          "drift": 0,
-          "volatility": 0.0013,
-          "decay": 0.95,
-          "event_id": "genesis",
-          "event_title": "Старт сезона RP"
-        },
         {
           "timestamp": 1790267976000,
           "price": 75,
@@ -4787,6 +4781,15 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 69.3612,
+          "drift": 0.0011,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
@@ -5264,24 +5267,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 62.9509,
-        "drift": 0.0021,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 62.6702,
+        "drift": -0.0042,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1795150980784,
-          "price": 51.2118,
-          "drift": -0.0042,
-          "volatility": 0.01,
-          "decay": 0.9,
-          "event_id": "evt_1795150980784_lqsp1",
-          "event_title": "Пагристан отверг диктат Гросса"
-        },
         {
           "timestamp": 1795151098217,
           "price": 50.1089,
@@ -6172,18 +6166,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 62.9509,
+          "drift": 0.0021,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 39.9396,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 39.8494,
+        "drift": -0.004,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -6797,18 +6800,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 39.9396,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 35.5017,
-        "drift": 0.001,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 35.3323,
+        "drift": -0.0038,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -7341,18 +7353,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 35.5017,
+          "drift": 0.001,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 25.3767,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 25.1254,
+        "drift": -0.0036,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -7885,18 +7906,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 25.3767,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 19.2584,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 19.161,
+        "drift": -0.0035,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -8357,18 +8387,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 19.2584,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 19.2932,
-        "drift": 0.0008,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 19.4046,
+        "drift": -0.0033,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -8946,29 +8985,29 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 19.2932,
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 16.0933,
-        "drift": 0.0008,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 16.3553,
+        "drift": -0.0033,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1790611095000,
-          "price": 21.0603,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1790611095000_message1378",
-          "event_title": "На сайте ИИХО по бронированию мест (при посредн..."
-        },
         {
           "timestamp": 1791222874000,
           "price": 18.7782,
@@ -9859,18 +9898,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 16.0933,
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 30.4953,
-        "drift": 0.0009,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 30.2794,
+        "drift": -0.0035,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -10367,18 +10415,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 30.4953,
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 35.7051,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 35.9805,
+        "drift": -0.0036,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -10866,18 +10923,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 35.7051,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 14.0524,
-        "drift": 0.0008,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 14.0143,
+        "drift": -0.0032,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -11698,18 +11764,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 14.0524,
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 10.3874,
-        "drift": 0.0015,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 10.3902,
+        "drift": -0.0031,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -12548,18 +12623,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 10.3874,
+          "drift": 0.0015,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 24.5483,
-        "drift": 0.0009,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 24.7316,
+        "drift": -0.0035,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -13434,18 +13518,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 24.5483,
+          "drift": 0.0009,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 4.6195,
-        "drift": -0.0007,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 4.6336,
+        "drift": -0.0028,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -14041,29 +14134,29 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 4.6195,
+          "drift": -0.0007,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "TGR": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 2.7678,
-        "drift": -0.0007,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 2.7489,
+        "drift": -0.0027,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1793618677476,
-          "price": 3.1412,
-          "drift": 0.002,
-          "volatility": 0.006,
-          "decay": 0.9,
-          "event_id": "evt_1793618677476_2muo4",
-          "event_title": "Переговоры в Пагристане"
-        },
         {
           "timestamp": 1793619085932,
           "price": 3.2449,
@@ -14954,18 +15047,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 2.7678,
+          "drift": -0.0007,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 5.6962,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 5.6878,
+        "drift": -0.003,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -15300,18 +15402,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 5.6962,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 4.7208,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 4.7442,
+        "drift": -0.003,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -15682,18 +15793,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 4.7208,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 7.2072,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений"
+        "timestamp": 1798058653519,
+        "price": 7.305,
+        "drift": -0.0032,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз..."
       },
       "history_anchors": [
         {
@@ -16136,18 +16256,27 @@
           "decay": 0.88,
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани..."
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 7.2072,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений"
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 35.6919,
-        "drift": 0,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений",
+        "timestamp": 1798058653519,
+        "price": 35.4402,
+        "drift": -0.004,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз...",
         "base_price": 50
       },
       "history_anchors": [
@@ -16538,18 +16667,28 @@
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани...",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 35.6919,
+          "drift": 0,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 17.5287,
-        "drift": 0.0008,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений",
+        "timestamp": 1798058653519,
+        "price": 17.733,
+        "drift": -0.0033,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз...",
         "base_price": 18
       },
       "history_anchors": [
@@ -17140,18 +17279,28 @@
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани...",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 17.5287,
+          "drift": 0.0008,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений",
+          "base_price": 18
         }
       ]
     },
     "TSH": {
       "current_anchor": {
-        "timestamp": 1798058637731,
-        "price": 9.7231,
-        "drift": -0.0008,
-        "volatility": 0.005,
-        "decay": 0.94,
-        "event_id": "evt_1798058637731_6gglx",
-        "event_title": "Рейтинг спортивных серий без поражений",
+        "timestamp": 1798058653519,
+        "price": 9.7683,
+        "drift": -0.0031,
+        "volatility": 0.012,
+        "decay": 0.9,
+        "event_id": "evt_1798058653519_7126b",
+        "event_title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз...",
         "base_price": 10
       },
       "history_anchors": [
@@ -17502,11 +17651,205 @@
           "event_id": "evt_1798058584785_3fsem",
           "event_title": "11. МАКСИМАЛЬНАЯ СЕРИЯ ПОБЕД ПОДРЯД (по убывани...",
           "base_price": 10
+        },
+        {
+          "timestamp": 1798058637731,
+          "price": 9.7231,
+          "drift": -0.0008,
+          "volatility": 0.005,
+          "decay": 0.94,
+          "event_id": "evt_1798058637731_6gglx",
+          "event_title": "Рейтинг спортивных серий без поражений",
+          "base_price": 10
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "evt_1798058653519_7126b",
+      "timestamp": 1798058653519,
+      "title": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по воз...",
+      "raw_text": "13. МАКСИМАЛЬНАЯ СЕРИЯ ПОРАЖЕНИЙ ПОДРЯД (по возрастанию, чем меньше, тем лучше)\n\n1.🥇Негеция — 0\n2.🥈Вергилия — 1\n3.🥉Хисолия — 2\n4. Южный Сапах — 2\n5. Асмаин — 2\n6. Гросс — 2\n7. Роха — 2\n8. Урия — 2\n9. Мантия — 3\n10. Аурумберг — 3\n11. Новая Кайландия — 3\n12. Ярландия — 3\n13. Северный Сапах — 4\n14. Ферондия — 4\n15. Люменария — 4\n16. Критания — 4\n17. Аустра — 4\n18. Расшатай — 4\n19. Процион (Просперия) — 4\n20. Фертенберг (Энландия / Фертилиум) — 4\n21. Войфтенн — 7\n22. Гайяна — 8\n23. Этрория — 8\n24. 👎🏻 Эшкирия — 13\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "ETH",
+          "drift": -0.0062,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "NEL",
+          "drift": -0.0057,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "VYN",
+          "drift": -0.0057,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "VNG",
+          "drift": -0.0047,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "YRL",
+          "drift": -0.0044,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "OIL",
+          "drift": -0.0042,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "ADM",
+          "drift": -0.004,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "VTN",
+          "drift": -0.004,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "RVN",
+          "drift": -0.0038,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "SHK",
+          "drift": -0.0036,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "KRN",
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "RSH",
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "PRN",
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "FRT",
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "VLT",
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "ETW",
+          "drift": -0.0036,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "AZM",
+          "drift": -0.0032,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "HRN",
+          "drift": -0.0031,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "URE",
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "OMY",
+          "drift": -0.0028,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "TSH",
+          "drift": -0.0031,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "NVR",
+          "drift": -0.003,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "TGR",
+          "drift": -0.0027,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "SVR",
+          "drift": -0.003,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": -0.0032,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "reason": "Военные удары, разрушения, протесты или конфликтный фон"
+        }
+      ],
+      "source": "regex"
+    },
     {
       "id": "evt_1798058637731_6gglx",
       "timestamp": 1798058637731,
@@ -25277,22 +25620,6 @@
           "volatility": 0.008,
           "decay": 0.93,
           "reason": "Расширение зоны экономического влияния и укрепление позиций в регионе"
-        }
-      ],
-      "source": "groq"
-    },
-    {
-      "id": "evt_1797211678392_ucoru",
-      "timestamp": 1797211678392,
-      "title": "Торговый договор Эллады и Мантии",
-      "raw_text": "Эллада и Мантия заключили торговый договор и договор о сотрудничестве",
-      "impacts": [
-        {
-          "ticker": "VLT",
-          "drift": 0.0043,
-          "volatility": 0.008,
-          "decay": 0.9,
-          "reason": "Подписание торгового договора и соглашения о сотрудничестве с Элладой стимулирует финансовый сектор Мантии"
         }
       ],
       "source": "groq"
