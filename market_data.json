@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "last_updated": 1798058359445,
+  "last_updated": 1798058386310,
   "genesis_timestamp": 1790267976000,
   "currencies": {
     "ETH": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 243.6534,
-        "drift": -0.0062,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 245.7257,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1793433656636,
-          "price": 253.7662,
-          "drift": -0.0062,
-          "volatility": 0.008,
-          "decay": 0.92,
-          "event_id": "evt_1793433656636_vqiz8",
-          "event_title": "Расследование инцидента с гражданином Люменарии"
-        },
         {
           "timestamp": 1793433843200,
           "price": 247.6984,
@@ -913,32 +904,32 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 243.6534,
+          "drift": -0.0062,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "VYN": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 1.8628,
-        "drift": -0.0057,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 1.8634,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили...",
         "base_price": 18,
         "status": "default",
         "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
       },
       "history_anchors": [
-        {
-          "timestamp": 1790267976000,
-          "price": 180,
-          "drift": 0,
-          "volatility": 0.0014,
-          "decay": 0.95,
-          "event_id": "genesis",
-          "event_title": "Старт сезона RP"
-        },
         {
           "timestamp": 1790267976000,
           "price": 180,
@@ -2024,29 +2015,32 @@
           "base_price": 18,
           "status": "default",
           "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 1.8628,
+          "drift": -0.0057,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+          "base_price": 18,
+          "status": "default",
+          "status_label": "СУВЕРЕННЫЙ ДЕФОЛТ"
         }
       ]
     },
     "NEL": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 214.022,
-        "drift": -0.0057,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 215.9572,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1794931877673,
-          "price": 175.635,
-          "drift": 0.0005,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1794931877673_vlp6l",
-          "event_title": "17 ноября — 4-й тур | Группа А:\n• Негеция — Асм..."
-        },
         {
           "timestamp": 1794960057488,
           "price": 171.9757,
@@ -2937,29 +2931,29 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 214.022,
+          "drift": -0.0057,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "VNG": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 109.8599,
-        "drift": -0.0047,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 112.2769,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1793009626482,
-          "price": 98.7964,
-          "drift": 0.0035,
-          "volatility": 0.005,
-          "decay": 0.9,
-          "event_id": "evt_1793009626482_wshh9",
-          "event_title": "Призыв Гросса к механизму недопущения конфликта"
-        },
         {
           "timestamp": 1793009785041,
           "price": 100.0911,
@@ -3850,18 +3844,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 109.8599,
+          "drift": -0.0047,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "YRL": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 69.6706,
-        "drift": -0.0044,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 70.0112,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -4691,6 +4694,15 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 69.6706,
+          "drift": -0.0044,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
@@ -5168,24 +5180,15 @@
     },
     "OIL": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 65,
-        "drift": -0.0042,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 63.6393,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1795150113141,
-          "price": 54.3732,
-          "drift": -0.0084,
-          "volatility": 0.012,
-          "decay": 0.9,
-          "event_id": "evt_1795150113141_6fek0",
-          "event_title": "Скандал: финансирование репрессий в Пагристане"
-        },
         {
           "timestamp": 1795150152803,
           "price": 54.1414,
@@ -6076,18 +6079,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 65,
+          "drift": -0.0042,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "VTN": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 41.0106,
-        "drift": -0.004,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 40.8323,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -6629,18 +6641,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 41.0106,
+          "drift": -0.004,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "RVN": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 35.8425,
-        "drift": -0.0038,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 35.8048,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -7101,18 +7122,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 35.8425,
+          "drift": -0.0038,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "SHK": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 24.8969,
-        "drift": -0.0036,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 25.2113,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -7573,18 +7603,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 24.8969,
+          "drift": -0.0036,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "KRN": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 19.9254,
-        "drift": -0.0035,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 19.7408,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -7973,18 +8012,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 19.9254,
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "RSH": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 18.993,
-        "drift": -0.0033,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 18.9465,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -8490,18 +8538,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 18.993,
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "FRT": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 15.378,
-        "drift": -0.0033,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 15.5102,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -9367,18 +9424,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 15.378,
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "VLT": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 31.8349,
-        "drift": -0.0035,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 31.7725,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -9803,18 +9869,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 31.8349,
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "ETW": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 34.0401,
-        "drift": -0.0036,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 34.433,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -10230,18 +10305,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 34.0401,
+          "drift": -0.0036,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "AZM": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 14.3883,
-        "drift": -0.0032,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 14.3031,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -10990,18 +11074,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 14.3883,
+          "drift": -0.0032,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "HRN": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 10.0447,
-        "drift": -0.0031,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 10.1093,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -11768,18 +11861,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 10.0447,
+          "drift": -0.0031,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "URE": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 24.6907,
-        "drift": -0.0035,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 24.2775,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -12582,18 +12684,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 24.6907,
+          "drift": -0.0035,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "OMY": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 4.4372,
-        "drift": -0.0028,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 4.4984,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -13117,29 +13228,29 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 4.4372,
+          "drift": -0.0028,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "TGR": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 2.8325,
-        "drift": -0.0027,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 2.8163,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
-        {
-          "timestamp": 1793612320520,
-          "price": 2.827,
-          "drift": 0.0033,
-          "volatility": 0.01,
-          "decay": 0.9,
-          "event_id": "evt_1793612320520_hhihx",
-          "event_title": "Переговоры в Пагристане"
-        },
         {
           "timestamp": 1793612344316,
           "price": 2.8547,
@@ -14030,18 +14141,27 @@
           "decay": 0.9,
           "event_id": "evt_1798058241158_47tf3",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1..."
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 2.8325,
+          "drift": -0.0027,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "NVR": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 5.7212,
-        "drift": -0.003,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 5.6993,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -14304,18 +14424,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 5.7212,
+          "drift": -0.003,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "SVR": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 4.7696,
-        "drift": -0.003,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 4.7743,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -14614,18 +14743,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 4.7696,
+          "drift": -0.003,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "FRZ": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 7.0525,
-        "drift": -0.0032,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 7.0999,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили..."
       },
       "history_anchors": [
         {
@@ -14996,18 +15134,27 @@
           "decay": 0.92,
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед"
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 7.0525,
+          "drift": -0.0032,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —..."
         }
       ]
     },
     "ADM": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 35.3645,
-        "drift": -0.004,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 35.2906,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили...",
         "base_price": 50
       },
       "history_anchors": [
@@ -15318,18 +15465,28 @@
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед",
           "base_price": 50
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 35.3645,
+          "drift": -0.004,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+          "base_price": 50
         }
       ]
     },
     "PRN": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 16.9011,
-        "drift": -0.0033,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 16.9306,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили...",
         "base_price": 18
       },
       "history_anchors": [
@@ -15840,18 +15997,28 @@
           "event_id": "evt_1798058344413_gtyba",
           "event_title": "Итоги турнирной статистики побед",
           "base_price": 18
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 16.9011,
+          "drift": -0.0033,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+          "base_price": 18
         }
       ]
     },
     "TSH": {
       "current_anchor": {
-        "timestamp": 1798058359445,
-        "price": 9.7315,
-        "drift": -0.0031,
-        "volatility": 0.012,
+        "timestamp": 1798058386310,
+        "price": 9.6291,
+        "drift": 0.0005,
+        "volatility": 0.005,
         "decay": 0.9,
-        "event_id": "evt_1798058359445_86mzu",
-        "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+        "event_id": "evt_1798058386310_gr7yk",
+        "event_title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили...",
         "base_price": 10
       },
       "history_anchors": [
@@ -16132,11 +16299,205 @@
           "event_id": "evt_1798058241158_47tf3",
           "event_title": "1. КОЛИЧЕСТВО СЫГРАННЫХ МАТЧЕЙ (по убыванию)\n\n1...",
           "base_price": 10
+        },
+        {
+          "timestamp": 1798058359445,
+          "price": 9.7315,
+          "drift": -0.0031,
+          "volatility": 0.012,
+          "decay": 0.9,
+          "event_id": "evt_1798058359445_86mzu",
+          "event_title": "4. ПОРАЖЕНИЯ (всего / в ОТ и Б / в осн. время —...",
+          "base_price": 10
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "evt_1798058386310_gr7yk",
+      "timestamp": 1798058386310,
+      "title": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергили...",
+      "raw_text": "5. ЗАБРОШЕННЫЕ ШАЙБЫ (по убыванию)\n\n1.🥇Вергилия — 103\n2.🥈Негеция — 87\n3.🥉Асмаин — 84\n4. Люменария — 61\n5. Процион (Просперия) — 55\n6. Фертенберг (Энландия / Фертилиум) — 54\n7. Хисолия — 50\n8. Войфтенн — 45\n9. Гросс — 43\n10. Аустра — 43\n11. Урия — 42\n12. Ярландия — 40\n13. Расшатай — 33\n14. Роха — 31\n15. Мантия — 24\n16. Южный Сапах — 23\n17. Критания — 20\n18. Этрория — 20\n19. Аурумберг — 18\n20. Северный Сапах — 16\n21. Новая Кайландия — 15\n22. Ферондия — 12\n23. Гайяна — 12\n24. 👎🏻 Эшкирия — 11\n— Пагристан — 0 (не играла)\n— Эллас — 0 (не играла)\n— Тория — 0 (не играла)",
+      "impacts": [
+        {
+          "ticker": "ETH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "NEL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VYN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VNG",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "YRL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "OIL",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "ADM",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VTN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "RVN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "SHK",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "KRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "RSH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "PRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "FRT",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "VLT",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "ETW",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "AZM",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "HRN",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "URE",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "OMY",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "TSH",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "NVR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "TGR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "SVR",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        },
+        {
+          "ticker": "FRZ",
+          "drift": 0.0005,
+          "volatility": 0.005,
+          "decay": 0.9,
+          "reason": "Позитивные геополитические или экономические факторы"
+        }
+      ],
+      "source": "regex"
+    },
     {
       "id": "evt_1798058359445_86mzu",
       "timestamp": 1798058359445,
@@ -22601,22 +22962,6 @@
         }
       ],
       "source": "regex"
-    },
-    {
-      "id": "evt_1797209353346_lympi",
-      "timestamp": 1797209353346,
-      "title": "Мобилизация резервистов в Гайяне",
-      "raw_text": "Гайяна начала проводить военные учения и созывать резервистов на военную подготовку",
-      "impacts": [
-        {
-          "ticker": "OMY",
-          "drift": -0.0055,
-          "volatility": 0.015,
-          "decay": 0.9,
-          "reason": "Мобилизация резервистов и военные учения сигнализируют о росте геополитической напряженности и потенциальных военных расходах, что умеренно давит на курс валюты"
-        }
-      ],
-      "source": "groq"
     }
   ]
 }
